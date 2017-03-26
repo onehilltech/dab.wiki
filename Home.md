@@ -1,5 +1,5 @@
 ## Developer Guide
 
-* [[Resolvers|Framework.Resolvers]]
+* [[Using resolvers to generate data|Framework.Resolvers]]
 
 

@@ -1,4 +1,4 @@
-[[Back to resolvers|Framework.Resolvers]]
+[[Back to resolvers|Framework.Resolvers#list-of-resolvers]]
 
 ## dab.computed
 

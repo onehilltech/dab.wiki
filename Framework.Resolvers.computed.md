@@ -1,4 +1,4 @@
-## dab.computed
+### dab.computed
 
 `dab.computed(f)` computes a value using the provided function `f`. `f` inherits
 the context of `dab.computed`.

@@ -5,6 +5,17 @@ value, which is resolved during the build process. A resolver can
 product a scalar value, an array, or an object. It just depends 
 the type of resolver.
 
+All resolvers have the signature `f (data, opts, callback)` where:
+
+* `data`: Root of current data model wrapped in 
+[object-path](https://github.com/mariocasciaro/object-path)
+* `opts`: Options passed to `dab.build`
+* `callback`: Function with signature `(err, value)`
+
+Lastly, if the resolver is the value of a hash, the context of the resolver
+is the current hash. This allows you to access the current values of the hash
+via `this` in the resolver function.
+
 ## List of Resolvers
 
 * [dab.computed](#dabcomputed)
@@ -12,9 +23,8 @@ the type of resolver.
 
 ### dab.computed
 
-`dab.computed (f)` computes a value using the provided function. The context
-of the function `f` depends on the location of the resolver. If the resolver
-is the value of a hash, then the context of 
+`dab.computed(f)` computes a value using the provided function `f`. `f` inherits
+the context of the `dab.computed`.
 
 ```javascript
 function computeEmail (data, opts, callback) {

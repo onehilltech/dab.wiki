@@ -2,6 +2,8 @@
 
 `dab.concat(arr*) -> []` concatenates a list of arrays into a single array. 
  
+### Example
+
 ```javascript
 function computeComment (user) {
   var i = user;

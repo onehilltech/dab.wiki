@@ -18,5 +18,6 @@ via `this` in the resolver function.
 ## List of resolvers
 
 * [[dab.computed|Framework.Resolvers.computed]]
+* [[dab.concat|Framework.Resolvers.concat]]
 * [[dab.ref|Framework.Resolvers.ref]]
 * [[dab.times|Framework.Resolvers.times]]

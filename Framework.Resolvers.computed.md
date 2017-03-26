@@ -1,3 +1,5 @@
+[[Back to resolvers|Framework.Resolvers]]
+
 ## dab.computed
 
 `dab.computed(f)` computes a value using the provided function `f`. `f` inherits

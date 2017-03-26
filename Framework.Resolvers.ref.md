@@ -14,3 +14,5 @@ var data = {
   ]
 };
 ```
+
+[[Back to resolvers|Framework.Resolvers#list-of-resolvers]]

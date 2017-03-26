@@ -7,8 +7,8 @@ the type of resolver.
 
 ## List of Resolvers
 
-* [[dab.computed|#dab.ref]]
-* dab.ref
+* [dab.computed](#dabcomputed)
+* [dab.ref](#dabref)
 
 ### dab.ref
 

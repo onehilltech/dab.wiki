@@ -1,5 +1,7 @@
 ## dab.concat
 
+### Description
+
 `dab.concat(arr*) -> []` concatenates a list of arrays into a single array. 
  
 ### Example

@@ -1,5 +1,3 @@
-[[Back to resolvers|Framework.Resolvers#list-of-resolvers]]
-
 ## dab.computed
 
 `dab.computed(f)` computes a value using the provided function `f`. `f` inherits
@@ -22,3 +20,5 @@ var data: {
   ]
 }
 ```
+
+[[Back to resolvers|Framework.Resolvers#list-of-resolvers]]

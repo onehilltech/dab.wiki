@@ -5,7 +5,7 @@ value, which is resolved during the build process. A resolver can
 product a scalar value, an array, or an object. It just depends 
 the type of resolver.
 
-All resolvers have the signature `f (data, opts, callback)` where:
+All resolvers have the signature `f (data, opts, callback)`:
 
 * `data`: Root of current data model wrapped in 
 [object-path](https://github.com/mariocasciaro/object-path)

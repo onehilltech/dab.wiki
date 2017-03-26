@@ -1,4 +1,4 @@
-### dab.concat
+## dab.concat
 
 `dab.concat(arr*) -> []` concatenates a list of arrays into a single array. 
  

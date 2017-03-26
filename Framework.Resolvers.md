@@ -17,32 +17,9 @@ via `this` in the resolver function.
 
 ## List of Resolvers
 
-* [dab.computed](#dabcomputed)
+* [[dab.computed|Framework.Resolvers.computed]]
 * [dab.ref](#dabref)
 * [dab.times](#dabtimes)
-
-### dab.computed
-
-`dab.computed(f)` computes a value using the provided function `f`. `f` inherits
-the context of `dab.computed`.
-
-```javascript
-function computeEmail (data, opts, callback) {
-  var email = this.first_name.toLowerCase () + '.' + 
-    this.last_name.toLowerCase () + '@no-reply.com';
-
-  return callback (null, email)
-}
-
-var data: {
-  users: [
-    {
-     first_name: 'John', 
-     last_name: 'Doe', 
-     email: dab.computed (computeEmail)
-  ]
-}
-```
 
 ### dab.ref
 

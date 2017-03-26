@@ -13,7 +13,8 @@ var data = {
   ],
 
   organizations: dab.times (5, function (data, opts, callback) {
-    return callback (null, {name: 'Organization' + this.index, owner: dab.ref ('users.0')});
+    var org = {name: 'Organization' + this.index, owner: dab.ref ('users.0')};
+    return callback (null, org);
   })  
 };
 ```

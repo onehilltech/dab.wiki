@@ -19,7 +19,6 @@ via `this` in the resolver function.
 
 * [dab.computed](#dabcomputed)
 * [dab.ref](#dabref)
-* [dab.times](#dabtimes)
 
 ### dab.computed
 
@@ -58,21 +57,5 @@ var data = {
   friendships: [
     {user1: dab.ref ('users.0'), user2: dab.ref ('users.1')}
   ]
-};
-```
-
-### dab.times
-
-`dab.times(n, f) -> []` executes function `f` `n` times. `dab.times` will generate
-an array of values. The values can be scalar or an object. The context of `f` is
-extend with:
-
-* `index`: The current index (or iteration) 
-
-```javascript
-var data = {
-  users: dab.times (10, function (data, opts, callback) {
-    return callback (null, {name: 'User' + this.index});
-  }
 };
 ```

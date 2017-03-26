@@ -19,6 +19,7 @@ via `this` in the resolver function.
 
 * [dab.computed](#dabcomputed)
 * [dab.ref](#dabref)
+* [dab.times](#dabtimes)
 
 ### dab.computed
 

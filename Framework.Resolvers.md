@@ -23,7 +23,7 @@ via `this` in the resolver function.
 ### dab.computed
 
 `dab.computed(f)` computes a value using the provided function `f`. `f` inherits
-the context of the `dab.computed`.
+the context of `dab.computed`.
 
 ```javascript
 function computeEmail (data, opts, callback) {
@@ -43,4 +43,17 @@ var data: {
 
 ### dab.ref
 
+`dab.ref(path)` resolves the `_id` of the model at `path`. 
 
+```javascript
+var data = {
+  users: [
+    {first_name: 'John', last_name: 'Doe'},
+    {first_name: 'Jane', last_name: 'Doe'}
+  ],
+  
+  friendships: [
+    {user1: dab.ref ('users.0'), user2: dab.ref ('users.1')}
+  ]
+};
+```

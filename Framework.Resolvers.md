@@ -27,7 +27,9 @@ the context of `dab.computed`.
 
 ```javascript
 function computeEmail (data, opts, callback) {
-  var email = this.first_name.toLowerCase () + '.' + this.last_name.toLowerCase () + '@no-reply.com';
+  var email = this.first_name.toLowerCase () + '.' + 
+    this.last_name.toLowerCase () + '@no-reply.com';
+
   return callback (null, email)
 }
 

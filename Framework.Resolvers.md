@@ -7,8 +7,7 @@ resolver.
 
 All resolvers have the signature `f (data, opts, callback)`:
 
-* `data`: Root of current data model wrapped in 
-[object-path](https://github.com/mariocasciaro/object-path)
+* `data`: Root of current data model with [object-path](https://github.com/mariocasciaro/object-path) interface
 * `opts`: Options passed to `dab.build`
 * `callback`: Function with signature `(err, value)`
 

@@ -25,11 +25,11 @@ var data = {
     {first_name: 'Jane', last_name: 'Doe'}
   ],
 
-  // generate 80 comments, and shuffle them
-  comments: dab.shuffle (
+  // randomly sample 50 comments
+  comments: dab.sample (
       dab.concat (
         dab.times (30, computeComment (0)),
-        dab.times (50, computeComment (1))))
+        dab.times (50, computeComment (1))), 50)
 };
 ```
 

@@ -1,7 +1,7 @@
 # Data Management
 
 * [dab.build](#dabbuild)
-* [dab.clearData](#dabclearData)
+* [dab.clear](#dabclear)
 * [dab.seed](#dabseed)
 
 ## dab.build
@@ -43,16 +43,26 @@ dab.build (data, function (err, data) {
 });
 ```
 
-## dab.clearData
+## dab.clear
 
-`dab.clearData(conn, models, callback)` clears the data on connection. 
+`dab.clear(models, conn, callback)` clears the data on connection. 
 
-* `conn`: Target connection to clear the data. If `conn` is omitted, then the 
-default connection is used. 
 * `models`: An optional array that explicitly states what models (or collections) 
 to clear. If `models` is omitted, then all models (or collections) on `conn` are
 cleared from the database.
+* `conn`: Target connection to clear the data. If `conn` is omitted, then the 
+default connection is used. 
 
+### Example
+
+This example will clear the data from the `users` table on the default
+database connection.
+
+```javascript
+dab.clear (['users'], function (err, data) {
+  // data is the generated data
+});
+```
 ## dab.seed
 
 `dab.seed(data, conn, callback)` seeds the database with the current collection of 

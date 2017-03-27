@@ -2,7 +2,7 @@
 
 ### Description
 
-`dab.filter(arr, f) -> {array|object}` filters the values in `arr` that match
+`dab.filter(vals, f) -> {array|object}` filters the values in `val` that match
 the truth test of `f(value, data, opts, callback)`. The `callback` has the
 signature `(err, bool)`.
  

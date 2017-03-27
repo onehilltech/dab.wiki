@@ -6,9 +6,16 @@
 
 ## dab.build
 
-`dab.build(data, opts, callback)` builds a data model from the `data` model specification. The result
-of `dab.build` is a hash of collections. Each element in the collection is a
-[mongoose](http://mongoosejs.com/) model.
+`dab.build(data, opts, callback)` builds a data model from the `data` model 
+specification.
+
+* `data`: The data specification to build
+* `opts`: Optional build options
+  * `id`: Id key for each model, default is `_id` 
+* `callback`: Callback object
+
+The result of `dab.build` is a hash of collections. Each element in the 
+collection is a [mongoose](http://mongoosejs.com/) model.
 
 ### Example
 

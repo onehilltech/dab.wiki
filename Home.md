@@ -1,7 +1,7 @@
 
 ## Developer Guide
 
-* [[API|Framework.API]]
+* [[API|Framework.API.Methods]]
 * [[Resolvers|Framework.Resolvers]]
 
 

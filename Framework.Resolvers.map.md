@@ -20,7 +20,11 @@ var data = {
   mapped: dab.map (
     dab.get ('users'), 
     function (item, data, opts, callback) {
-      var ret = {first_name: item.first_name.toLowerCase (), last_name: item.last_name.toLowerCase()};
+      var ret = {
+        first_name: item.first_name.toLowerCase (), 
+        last_name: item.last_name.toLowerCase ()
+      };
+
       return callback (null, ret);
     })
 };

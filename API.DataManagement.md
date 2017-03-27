@@ -30,7 +30,7 @@ var data = {
 
   comments: dab.times (100000, function (data, opts, callback) {
     var comment = {
-      user: dab.ref (dab.sample (data.get ('users')): 
+      user: dab.ref (dab.sample (dab.get ('users')): 
       comment: 'This is comment ' + this.index
     };
 

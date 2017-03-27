@@ -41,7 +41,6 @@ var data = {
 dab.build (data, function (err, data) {
   // data is the generated data
 });
-
 ```
 
 ## dab.clearData

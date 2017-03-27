@@ -9,6 +9,10 @@ signature `(err, bool)`.
 ### Example
 
 ```javascript
+function filterComment (val, data, opts, callback) {
+  return callback (null, val.comment !== 'This is comment number 1');
+}
+
 function computeComment (user) {
   var i = user;
 
@@ -26,11 +30,13 @@ var data = {
     {first_name: 'Jane', last_name: 'Doe'}
   ],
 
-  // Generate 80 comments between users.0 and users.1
-  comments: dab.concat (
-    dab.times (30, computeComment (0)),
-    dab.times (50, computeComment (1))
-  )
+  // Generate 80 comments between users.0 and users.1, and filter
+  // the comments with a specific message.
+  comments: dab.filter (
+      dab.concat (
+        dab.times (30, computeComment (0)),
+        dab.times (50, computeComment (1))
+      ), filterComment)
 };
 ```
 

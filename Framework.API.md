@@ -32,6 +32,16 @@ var data = {
 };
 ```
 
+## dab.clearData
+
+`dab.clearData(conn, models, callback)` clears the data on connection. 
+
+* `conn`: Target connection to clear the data. If `conn` is omitted, then the 
+default connection is used. 
+* `models`: An optional array that explicitly states what models (or collections) 
+to clear. If `models` is omitted, then all models (or collections) on `conn` are
+cleared from the database.
+
 ## dab.seed
 
 `dab.seed(data, conn, callback)` seeds the database with the current collection of 

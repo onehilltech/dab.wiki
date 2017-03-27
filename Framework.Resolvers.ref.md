@@ -1,6 +1,10 @@
-### dab.ref
+## dab.ref
+
+### Description
 
 `dab.ref(path)` resolves the `_id` of the model at `path`. 
+
+### Examples
 
 ```javascript
 var data = {

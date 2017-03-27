@@ -1,7 +1,7 @@
 
 ## API
 
-* [[Data Management|API.Management]]
-* [[Resolvers|Framework.Resolvers]]
+* [[Data Management|API.DataManagement]]
+* [[Resolvers|API.Resolvers]]
 
 

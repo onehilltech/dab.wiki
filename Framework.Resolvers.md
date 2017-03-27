@@ -23,5 +23,6 @@ via `this` in the resolver function.
 * [[dab.filter|Framework.Resolvers.filter]]
 * [[dab.ref|Framework.Resolvers.ref]]
 * [[dab.times|Framework.Resolvers.times]]
+* [[dab.sample|Framework.Resolvers.sample]]
 * [[dab.shuffle|Framework.Resolvers.shuffle]]
 

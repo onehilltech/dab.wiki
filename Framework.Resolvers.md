@@ -21,6 +21,7 @@ via `this` in the resolver function.
 * [[dab.concat|Framework.Resolvers.concat]]
 * [[dab.get|Framework.Resolvers.get]]
 * [[dab.filter|Framework.Resolvers.filter]]
+* [[dab.map|Framework.Resolvers.map]]
 * [[dab.ref|Framework.Resolvers.ref]]
 * [[dab.times|Framework.Resolvers.times]]
 * [[dab.sample|Framework.Resolvers.sample]]

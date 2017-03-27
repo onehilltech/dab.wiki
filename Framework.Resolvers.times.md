@@ -1,10 +1,14 @@
-### dab.times
+## dab.times
+
+### Description
 
 `dab.times(n, f) -> []` executes the function `f` `n` times. The resolved value 
 is an array. The context of function `f` is extended with
 
 * `index`: The current index, or iteration
  
+### Example
+
 ```javascript
 var data = {
   users: [

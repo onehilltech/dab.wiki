@@ -24,8 +24,8 @@ comment will randomly select a user as the commenter.
 
 ```javascript
 var data = {
-  users: dab.times (100, function (i, opts, callback) {
-    return callback (null, {name: 'User ' + i});
+  users: dab.times (100, function (data, opts, callback) {
+    return callback (null, {name: 'User ' + this.index});
   }),
 
   comments: dab.times (100000, function (data, opts, callback) {

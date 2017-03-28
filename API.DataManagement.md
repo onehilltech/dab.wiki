@@ -59,7 +59,7 @@ This example will clear the data from the `users` table on the default
 database connection.
 
 ```javascript
-dab.clear (['users'], function (err, data) {
+dab.clear (['user'], function (err, data) {
   // data is the generated data
 });
 ```

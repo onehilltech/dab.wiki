@@ -14,7 +14,7 @@ All resolvers have the signature `f (data, opts, callback)`:
 ## List of resolvers
 
 * [[dab.computed|API.Resolvers.computed]]
-* [[dab.concat|Framework.Resolvers.concat]]
+* [[dab.concat|API.Resolvers.concat]]
 * [[dab.get|Framework.Resolvers.get]]
 * [[dab.filter|Framework.Resolvers.filter]]
 * [[dab.map|Framework.Resolvers.map]]

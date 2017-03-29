@@ -17,7 +17,7 @@ via `this` in the resolver function.
 
 ## List of resolvers
 
-* [[dab.computed|Framework.Resolvers.computed]]
+* [[dab.computed|API.Resolvers.computed]]
 * [[dab.concat|Framework.Resolvers.concat]]
 * [[dab.get|Framework.Resolvers.get]]
 * [[dab.filter|Framework.Resolvers.filter]]

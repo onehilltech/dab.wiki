@@ -10,9 +10,9 @@
 function computeComment (user) {
   var i = user;
 
-  return function __computeComment (data, opts, callback) {
-    const user = data.get ('users.' + i + '._id');
-    const comment = 'This is comment number ' + (this.index + 1);
+  return function __computeComment (i, opts, callback) {
+    const user = dab.get ('users.' + i + '._id');
+    const comment = 'This is comment number ' + (i + 1);
 
     return callback (null, {user: user, comment: comment});
   }

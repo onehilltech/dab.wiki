@@ -2,7 +2,7 @@
 
 ### Description
 
-`dab.concat(arr*) -> []` concatenates a list of arrays into a single array. 
+`dab.concat(arr*) -> []` concatenates a list of arrays into a single array.
  
 ### Example
 

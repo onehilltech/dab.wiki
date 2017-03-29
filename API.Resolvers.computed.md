@@ -2,8 +2,8 @@
 
 ### Description
 
-`dab.computed(f)` computes a value using the provided function `f`. `f` inherits
-the context of `dab.computed`.
+`dab.computed(f)` computes a value using the provided function `f`. `f` has
+the context of the current data model.
 
 ### Example
 

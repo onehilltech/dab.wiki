@@ -11,10 +11,6 @@ All resolvers have the signature `f (data, opts, callback)`:
 * `opts`: Options passed to `dab.build`
 * `callback`: Function with signature `(err, value)`
 
-Lastly, if the resolver is the value of a hash, the context of the resolver
-is the current hash. This allows you to access the current values of the hash
-via `this` in the resolver function.
-
 ## List of resolvers
 
 * [[dab.computed|API.Resolvers.computed]]

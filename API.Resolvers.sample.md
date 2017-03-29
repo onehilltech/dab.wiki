@@ -2,7 +2,7 @@
 
 ### Description
 
-`dab.sample(arr, n) -> []` randomly selects `n` values from `arr`. If you do not
+`dab.sample(arr, [n]) -> []` randomly selects `n` values from `arr`. If you do not
 provide a value for `n`, the a random element from `arr` is returned. 
  
 ### Example

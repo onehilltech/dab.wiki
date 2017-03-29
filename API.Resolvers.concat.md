@@ -8,10 +8,10 @@
 
 ```javascript
 function computeComment (user) {
-  var i = user;
+  var u = user;
 
   return function __computeComment (i, opts, callback) {
-    const user = dab.get ('users.' + i + '._id');
+    const user = dab.get ('users.' + u + '._id');
     const comment = 'This is comment number ' + (i + 1);
 
     return callback (null, {user: user, comment: comment});

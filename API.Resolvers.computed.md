@@ -15,7 +15,7 @@ function randomInt (opts, callback) {
 
 var data: {
   users: [
-    { first_name: 'John', last_name: 'Doe', age: age: dab.computed (computeAge) }
+    { first_name: 'John', last_name: 'Doe', age: age: dab.computed (randomInt) }
   ]
 }
 ```

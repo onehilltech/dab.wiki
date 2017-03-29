@@ -9,16 +9,16 @@ signature `(err, bool)`.
 ### Example
 
 ```javascript
-function filterComment (val, data, opts, callback) {
+function filterComment (val, opts, callback) {
   return callback (null, val.comment !== 'This is comment number 1');
 }
 
 function computeComment (user) {
-  var i = user;
+  var u = user;
 
-  return function __computeComment (data, opts, callback) {
-    const user = data.get ('users.' + i + '._id');
-    const comment = 'This is comment number ' + (this.index + 1);
+  return function __computeComment (i, opts, callback) {
+    const user = dab.get ('users.' + u + '._id');
+    const comment = 'This is comment number ' + (i + 1);
 
     return callback (null, {user: user, comment: comment});
   }
@@ -40,4 +40,4 @@ var data = {
 };
 ```
 
-[[Back to resolvers|Framework.Resolvers#list-of-resolvers]]
+[[Back to resolvers|API.Resolvers#list-of-resolvers]]

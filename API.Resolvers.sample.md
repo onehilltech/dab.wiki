@@ -34,4 +34,4 @@ var data = {
 };
 ```
 
-[[Back to resolvers|Framework.Resolvers#list-of-resolvers]]
+[[Back to resolvers|API.Resolvers#list-of-resolvers]]

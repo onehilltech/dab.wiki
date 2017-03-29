@@ -6,7 +6,7 @@
 
 ## dab.build
 
-`dab.build(data, opts, callback)` builds a data model from the `data` model 
+`dab.build(data, [opts], callback)` builds a data model from the `data` model 
 specification.
 
 * `data`: The data specification to build
@@ -45,7 +45,7 @@ dab.build (data, function (err, data) {
 
 ## dab.clear
 
-`dab.clear(models, conn, callback)` clears the data on connection. 
+`dab.clear([models], [conn], callback)` clears the data on connection. 
 
 * `models`: An optional array that explicitly states what models (or collections) 
 to clear. If `models` is omitted, then all models (or collections) on `conn` are
@@ -65,7 +65,7 @@ dab.clear (['user'], function (err, data) {
 ```
 ## dab.seed
 
-`dab.seed(data, conn, callback)` seeds the database with the current collection of 
+`dab.seed(data, [conn], callback)` seeds the database with the current collection of 
 [mongoose](http://mongoosejs.com/) documents. Each key in the hash corresponds to 
 the plural name of the model registered with the mongoose connection. For example, 
 the key `users` implies mongoose has a model named `user`. 
@@ -88,5 +88,3 @@ async.waterfall ([
   }
 ], callback);
 ```
-
-## dab.clearData

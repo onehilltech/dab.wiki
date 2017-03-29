@@ -19,7 +19,7 @@ All resolvers have the signature `f (data, opts, callback)`:
 * [[dab.get|API.Resolvers.get]]
 * [[dab.map|API.Resolvers.map]]
 * [[dab.ref|API.Resolvers.ref]]
-* [[dab.times|Framework.Resolvers.times]]
-* [[dab.sample|Framework.Resolvers.sample]]
-* [[dab.shuffle|Framework.Resolvers.shuffle]]
+* [[dab.times|API.Resolvers.times]]
+* [[dab.sample|API.Resolvers.sample]]
+* [[dab.shuffle|API.Resolvers.shuffle]]
 

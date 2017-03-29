@@ -4,8 +4,7 @@
 
 `dab.map(values, f) -> *` maps the values in `values` using the provided
 function `f(value, data, opts, callback)`. The `callback` has the
-signature `(err, value)`. If `values` is a hash, then the context of `f` 
-is the current hash.
+signature `(err, value)`. The context of `f` is the current data model.
 
 ### Example
 

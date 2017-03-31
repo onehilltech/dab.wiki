@@ -5,11 +5,12 @@ value, which is resolved during the build process. A resolver can
 produce a scalar, an array, or an object. It just depends the type of 
 resolver.
 
-All resolvers have the signature `f (data, opts, callback)`:
+All resolvers have the signature `f (opts, callback)`:
 
-* `data`: Root of current data model with [object-path](https://github.com/mariocasciaro/object-path) interface
 * `opts`: Options passed to `dab.build`
 * `callback`: Function with signature `(err, value)`
+
+The context of all resolvers is a `Resolver` object.
 
 ## List of resolvers
 

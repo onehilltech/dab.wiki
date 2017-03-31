@@ -5,13 +5,6 @@ value, which is resolved during the build process. A resolver can
 produce a scalar, an array, or an object. It just depends the type of 
 resolver.
 
-All resolvers have the signature `f (opts, callback)`:
-
-* `opts`: Options passed to `dab.build`
-* `callback`: Function with signature `(err, value)`
-
-The context of all resolvers is a `Resolver` object.
-
 ## List of resolvers
 
 * [[dab.computed|API.Resolvers.computed]]

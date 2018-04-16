@@ -3,7 +3,9 @@
 ### Description
 
 `dab.computed(f)` computes an context-specific value using the provided 
-function `f`. `f` has the context of the current resolver.
+function `f -> value|Promise`. 
+
+`f` has the context of the current resolver.
 
 ### Example
 

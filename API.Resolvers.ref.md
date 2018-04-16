@@ -14,7 +14,7 @@ var data = {
   ],
   
   friendships: [
-    {user1: dab.ref ('users.0'), user2: dab.ref ('users.1')}
+    {user1: dab.ref ('users[0]'), user2: dab.ref ('users[1]')}
   ]
 };
 ```

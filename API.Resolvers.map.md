@@ -4,7 +4,7 @@
 
 `dab.map(values, f) -> *` maps the items in `values` using the provided
 function `f`. The function `f` is expected to have the signature 
-`f(item, index|key) -> value` depending on `values` being an array or a plain
+`f(item, index|key) -> value|Promise` depending on `values` being an array or a plain
 object.
 
 The context of `f` is the current resolver.

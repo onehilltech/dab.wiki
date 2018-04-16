@@ -3,8 +3,11 @@
 ### Description
 
 `dab.map(values, f) -> *` maps the values in `values` using the provided
-function `f(value, data, opts, callback)`. The `callback` has the
-signature `(err, value)`. The context of `f` is the current data model.
+function `f`. The function `f` is expected to have the signature 
+`f(value, index|key) -> value` depending on `values` being an array or a plain
+object.
+
+The context of `f` is the current resolver.
 
 ### Example
 

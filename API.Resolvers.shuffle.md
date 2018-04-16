@@ -11,7 +11,7 @@ function computeComment (i) {
   const user = dab.ref (dab.sample (data.get ('users')));
   const comment = `This is comment number ${i + 1}`;
 
-  return {user, comment});
+  return {user, comment};
 }
 
 var data = {

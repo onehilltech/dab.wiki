@@ -21,7 +21,7 @@ var data = {
   // create a profile for each user
   profiles: dab.map (
     dab.get ('users'), 
-    function (item) {
+    function (item, i) {
       return {_id: item._id, show_unread_messages: false};
     })
 };

@@ -9,7 +9,7 @@
 ```javascript
 function computeComment (user) {
   return function __computeComment (i) {
-    const user = dab.ref (`users.${u}`);
+    const user = dab.ref (`users.${user}`);
     const comment = `This is comment number ${i + 1}`;
 
     return {user, comment};

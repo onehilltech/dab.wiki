@@ -3,24 +3,21 @@
 ### Description
 
 `dab.filter(vals, f) -> {array|object}` filters the values in `val` that match
-the truth test of `f(value, data, opts, callback)`. The `callback` has the
-signature `(err, bool)`.
+the truth test. The function `f` has the signature `f(value, index|key) -> bool`.
  
 ### Example
 
 ```javascript
-function filterComment (val, opts, callback) {
-  return callback (null, val.comment !== 'This is comment number 1');
+function filterComment (val) {
+  return val.comment !== 'This is comment number 1';
 }
 
 function computeComment (user) {
-  var u = user;
+  return function __computeComment (i) {
+    const user = dab.ref (`users.${user}`);
+    const comment = `This is comment number ${i + 1}`;
 
-  return function __computeComment (i, opts, callback) {
-    const user = dab.get ('users.' + u + '._id');
-    const comment = 'This is comment number ' + (i + 1);
-
-    return callback (null, {user: user, comment: comment});
+    return {user, comment};
   }
 }
 

@@ -11,13 +11,11 @@
 
 ```javascript
 function computeComment (user) {
-  var u = user;
+  return function __computeComment (i) {
+    const user = data.ref (`users[${user}]`);
+    const comment = `This is comment number ${i + 1}`;
 
-  return function __computeComment (i, opts, callback) {
-    const user = data.get ('users.' + u + '._id');
-    const comment = 'This is comment number ' + (i + 1);
-
-    return callback (null, {user: user, comment: comment});
+    return {user, comment};
   }
 }
 

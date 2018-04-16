@@ -2,19 +2,17 @@
 
 ### Description
 
-`dab.concat(arr*) -> []` concatenates a list of arrays into a single array.
+`dab.concat(...arrays) -> []` concatenates a list of arrays into a single array.
  
 ### Example
 
 ```javascript
 function computeComment (user) {
-  var u = user;
+  return function __computeComment (i) {
+    const user = dab.ref (`users.${u}`);
+    const comment = `This is comment number ${i + 1}`;
 
-  return function __computeComment (i, opts, callback) {
-    const user = dab.get ('users.' + u + '._id');
-    const comment = 'This is comment number ' + (i + 1);
-
-    return callback (null, {user: user, comment: comment});
+    return {user, comment};
   }
 }
 

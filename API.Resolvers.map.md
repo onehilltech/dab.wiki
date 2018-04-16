@@ -18,16 +18,11 @@ var data = {
     {first_name: 'Jane', last_name: 'Doe'}
   ],
 
-  // convert first_name and last_name to lowercase
-  mapped: dab.map (
+  // create a profile for each user
+  profiles: dab.map (
     dab.get ('users'), 
-    function (item, data, opts, callback) {
-      var ret = {
-        first_name: item.first_name.toLowerCase (), 
-        last_name: item.last_name.toLowerCase ()
-      };
-
-      return callback (null, ret);
+    function (item) {
+      return {_id: item._id, show_unread_messages: false};
     })
 };
 ```

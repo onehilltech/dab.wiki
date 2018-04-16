@@ -2,20 +2,19 @@
 
 ### Description
 
-`dab.computed(f)` computes a value using the provided function `f`. `f` has
-the context of the current data model.
+`dab.computed(f)` computes an context-specific value using the provided 
+function `f`. `f` has the context of the current resolver.
 
 ### Example
 
 ```javascript
-function randomInt (opts, callback) {
-  var age = Math.floor (Math.random () * (60 - 18)) + 18;
-  return callback (null, age);
+function randomInt () {
+  return Math.floor (Math.random () * (60 - 18)) + 18;
 }
 
 var data: {
   users: [
-    { first_name: 'John', last_name: 'Doe', age: age: dab.computed (randomInt) }
+    { first_name: 'John', last_name: 'Doe', age: dab.computed (randomInt) }
   ]
 }
 ```

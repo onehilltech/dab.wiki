@@ -13,7 +13,9 @@ var data = {
     {first_name: 'Jane', last_name: 'Doe'}
   ],
 
-  backup: dab.get ('users')
+  backups: [
+    dab.get ('users')
+  ]
 };
 ```
 
